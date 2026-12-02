@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saifuddinmehboob.github.io/pins/sitemap.xml
